@@ -8,7 +8,7 @@ const knowledgeBase: KnowledgeEntry[] = [
   // ── ROTULAGEM E EMBALAGEM ──
   {
     keywords: ['rótulo', 'rotulagem', 'etiqueta', 'label'],
-    response: `📦 **Rotulagem Obrigatória (RDC 429/2020 + IN 75/2020)**
+    response: `📦 Rotulagem Obrigatória (RDC 429/2020 + IN 75/2020)
 
 ✅ Todo produto embalado deve ter:
 - Denominação do produto
@@ -25,7 +25,7 @@ const knowledgeBase: KnowledgeEntry[] = [
   },
   {
     keywords: ['embalagem', 'embalado', 'envase', 'sachet', 'pote', 'frasco'],
-    response: `📦 **Embalagens para Alimentos**
+    response: `📦 Embalagens para Alimentos
 
 ✅ Use apenas embalagens com símbolo de "apto para contato com alimentos" (copo e garfo).
 ⚠️ Embalagens devem ser íntegras, limpas e sem odores.
@@ -63,17 +63,17 @@ Frase obrigatória: "Alérgicos: contém [alérgeno]" ou "Pode conter [alérgeno
 
 Nem todo produto precisa de registro. Depende da categoria:
 
-✅ **Dispensados de registro** (apenas notificação): biscoitos, massas, café, chá, água mineral, sal, vinagre, temperos desidratados.
+✅ Dispensados de registro (apenas notificação): biscoitos, massas, café, chá, água mineral, sal, vinagre, temperos desidratados.
 
-⚠️ **Cadastro obrigatório**: sucos, néctares, refrigerantes, isotônicos, cervejas.
+⚠️ Cadastro obrigatório**: sucos, néctares, refrigerantes, isotônicos, cervejas.
 
-🛑 **Registro obrigatório**: alimentos para fins especiais, novos alimentos, ingredientes bioativos, probióticos.
+🛑 Registro obrigatório: alimentos para fins especiais, novos alimentos, ingredientes bioativos, probióticos.
 
-Acesse: **sistemas.anvisa.gov.br** → ANUVIS para verificar sua categoria.`
+Acesse: sistemas.anvisa.gov.br→ ANUVIS para verificar sua categoria.`
   },
   {
     keywords: ['anvisa', 'rdc', 'resolução', 'agência'],
-    response: `🏛️ **ANVISA — Principais Normas para Alimentos**
+    response: `🏛️ ANVISA — Principais Normas para Alimentos
 
 - RDC 216/2004 — Boas Práticas para Serviços de Alimentação
 - RDC 429/2020 — Rotulagem de Alimentos

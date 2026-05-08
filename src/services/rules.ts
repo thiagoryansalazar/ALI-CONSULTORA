@@ -54,7 +54,7 @@ export function checkRules(message: string, profile: UserProfile): RuleResponse 
   if (normalize(msg).includes('quem e voce') || normalize(msg).includes('quem é você') || normalize(msg).includes('o que e ali') || normalize(msg).includes('o que é ali')) {
     return {
       matched: true,
-      response: `Sou a **ALI** — Assistente de Legalização Inteligente! 🤖\n\nFui criada para ajudar microempreendedores de alimentos a entender as regras da ANVISA e MAPA de forma simples e prática.\n\n⚠️ Importante: Não substituo consultores presenciais ou laudos oficiais.`
+      response: `Sou a **ALI** — Sua consultora inteligente! 🤖\n\nFui criada para ajudar microempreendedores de alimentos a entender as regras da ANVISA e MAPA de forma simples e prática.\n\n⚠️ Importante: Não substituo consultores presenciais ou laudos oficiais.`
     };
   }
 
